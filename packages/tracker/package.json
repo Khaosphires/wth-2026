@@ -1,0 +1,23 @@
+{
+  "name": "@wth/tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Person tracker, movement predictor and habit model for the LiDAR scans in docs/contract.md section A.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./node": "./src/node.ts",
+    "./sim": "./src/sim/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "train": "tsx scripts/train.ts",
+    "evaluate": "tsx scripts/evaluate.ts",
+    "seed-habits": "tsx scripts/seed-habits.ts",
+    "habit-experiment": "tsx scripts/habit-experiment.ts"
+  },
+  "devDependencies": {
+    "@wth/contract": "*"
+  }
+}

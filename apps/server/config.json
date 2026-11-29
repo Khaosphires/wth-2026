@@ -1,0 +1,49 @@
+{
+  "stillnessWarnS": 20,
+  "escalationS": 15,
+  "hubOfflineAfterMs": 3000,
+  "radarOfflineAfterMs": 3000,
+  "fallNotSeenS": 6,
+  "fallClearVisibleS": 10,
+  "doorOfflineAfterMs": 5000,
+  "doors": {
+    "1": "Room door"
+  },
+  "zones": [
+    {
+      "id": "chair",
+      "name": "Chair",
+      "kind": "rest",
+      "polygon": [[-400, 300], [400, 300], [400, 1000], [-400, 1000]]
+    },
+    {
+      "id": "doorway",
+      "name": "Doorway",
+      "kind": "exit",
+      "polygon": [[-2000, 1700], [-1500, 1700], [-1500, 2700], [-2000, 2700]]
+    }
+  ],
+  "tracker": {
+    "lidar_zero_offset_deg": 0,
+    "lidar_clockwise": true
+  },
+  "habits": {
+    "path": "data/habits.json",
+    "saveEveryS": 60,
+    "seedDays": 3,
+    "seedCyclesPerDay": 5,
+    "seedRandom": 7
+  },
+  "alerts": {
+    "stillCarryRadiusMm": 250,
+    "personStaleMs": 1000
+  },
+  "fallCheck": {
+    "enabled": true
+  },
+  "mock": {
+    "vitalsLockS": 11,
+    "stillnessWarnS": 12,
+    "escalationS": 10
+  }
+}

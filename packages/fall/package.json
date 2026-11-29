@@ -1,0 +1,18 @@
+{
+  "name": "@wth/fall",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fall check (radar sudden motion + LiDAR torso vanish), ported to TypeScript from the original C++ FallDetector.h, fed by docs/contract.md lines.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

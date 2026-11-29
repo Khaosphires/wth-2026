@@ -1,0 +1,27 @@
+# dependencies and build output
+node_modules/
+dist/
+build/
+.pio/
+*.tsbuildinfo
+coverage/
+
+# OS and logs
+.DS_Store
+*.log
+
+# secrets (the example file is allowed)
+.env*
+!.env.example
+
+# run-time data (learned habits, recordings)
+data/
+recordings/
+
+# cloud/: the site's public/ folder is build output; .local/ holds private tokens
+cloud/site/public/*
+!cloud/site/public/.gitkeep
+cloud/.local/
+
+# never commit a family link or its QR code: they contain the view key
+family-link*

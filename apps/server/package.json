@@ -1,0 +1,25 @@
+{
+  "name": "@wth/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mock": "tsx src/main.ts mock",
+    "serve": "tsx src/main.ts serve",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "sim-recording": "tsx scripts/make-sim-recording.ts",
+    "fake-hub": "tsx scripts/fake-hub-tcp.ts"
+  },
+  "dependencies": {
+    "@wth/contract": "*",
+    "@wth/fall": "*",
+    "@wth/tracker": "*",
+    "serialport": "^13.0.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/ws": "^8.5.13"
+  }
+}

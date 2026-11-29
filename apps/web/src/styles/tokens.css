@@ -1,0 +1,80 @@
+/*
+ * Presense design tokens. Health-app style: quiet neutral background, white cards, and colours
+ * that each mean one thing.
+ *   breathing = blue, heart = rose, AI (forecast, habits) = violet       -> identity of a metric
+ *   good = green, warning = amber, emergency = red, offline = grey       -> state (always with an icon + words)
+ * Breathing, heart and AI were checked together with the dataviz validator (light, on white):
+ * lightness band, chroma, colour-blind separation and contrast all pass.
+ */
+:root {
+  color-scheme: light;
+
+  /* surfaces */
+  --bg: #f2f3f5;
+  --surface: #ffffff;
+  --surface-2: #f6f7f9;
+  --surface-3: #eceef2;
+  --line: #e4e7ec;
+  --line-strong: #cfd4dc;
+
+  /* ink */
+  --ink: #101828;
+  --ink-2: #475467;
+  --ink-3: #667085;
+  --on-strong: #ffffff;
+
+  /* metric identity */
+  --breath: #1c7fc4;
+  --breath-soft: #e7f1fa;
+  --breath-ink: #145f93;
+  --heart: #c4377c;
+  --heart-soft: #fbe9f2;
+  --heart-ink: #962a5f;
+  --ai: #6a4fd0;
+  --ai-soft: #efebfc;
+  --ai-ink: #4d36a8;
+
+  /* state */
+  --good: #12a06a;
+  --good-soft: #e3f6ee;
+  --good-ink: #0b6e49;
+  --warn: #d98a06;
+  --warn-soft: #fdf2db;
+  --warn-ink: #7a4b00;
+  --bad: #dc3b2e;
+  --bad-soft: #fde8e6;
+  --bad-ink: #a32419;
+  --off: #8a93a3;
+  --off-soft: #eef0f3;
+
+  /* floor plan */
+  --plan-bg: #fafbfc;
+  --plan-grid: #edf0f4;
+  --plan-wall: #1d2939;
+
+  /* type */
+  --font: 'Inter Variable', Inter, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-md: 0.9375rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 3.25rem;
+
+  /* space and shape */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --radius: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --shadow: 0 1px 2px rgb(16 24 40 / 5%), 0 8px 24px -16px rgb(16 24 40 / 18%);
+  --shadow-lg: 0 2px 4px rgb(16 24 40 / 6%), 0 24px 48px -24px rgb(16 24 40 / 28%);
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
